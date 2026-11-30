@@ -1,6 +1,6 @@
 interface:
-  display_name: "Conselho de IAs Nativo"
-  short_description: "Agentes independentes, revisão anônima e síntese"
-  default_prompt: "Use $native-llm-council para comparar propostas independentes para esta decisão."
+  display_name: "Conselho de IA para decisões de negócio"
+  short_description: "Compare opções, custos e riscos antes de decidir"
+  default_prompt: "Use $native-llm-council para comparar estas propostas de fornecedores e indicar o que devo confirmar antes de contratar."
 policy:
   allow_implicit_invocation: false

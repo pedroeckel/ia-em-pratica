@@ -211,9 +211,9 @@
   {
     "id": "native-llm-council",
     "type": "skill",
-    "title": "Conselho de IAs Nativo",
-    "summary": "Compare três análises independentes, receba três revisões novas e uma síntese com evidências e divergências.",
-    "outcome": "Uma recomendação auditável para uma decisão, com limites e próximos passos.",
+    "title": "Conselho de IA para decisões de negócio",
+    "summary": "Compare fornecedores, projetos ou propostas. Veja qual opção atende melhor ao seu objetivo, o que pesa na escolha e o que confirmar antes de decidir.",
+    "outcome": "Uma recomendação com os motivos da escolha, os riscos e a próxima pergunta a fazer.",
     "provider": "Pedro Eckel",
     "ownership": "autoral",
     "url": "https://github.com/pedroeckel/ia-em-pratica/tree/main/skills/native-llm-council",
@@ -229,19 +229,19 @@
       "claude-code"
     ],
     "compatibility": {
-      "codex": "Protocolo exercitado com subagentes nativos hospedados; a instalação desta versão no Codex local permanece em avaliação.",
-      "claude-code": "Adaptação documentada para Agent nativo; instalação e execução no Claude Code ainda não verificadas."
+      "codex": "Requer análises independentes no próprio cliente. A execução completa da versão 0.2.0 neste cliente está em avaliação.",
+      "claude-code": "Requer análises independentes no próprio cliente. A execução completa da versão 0.2.0 neste cliente está em avaliação."
     },
     "validation": {
       "status": "em-avaliacao",
       "date": null,
-      "version": "0.1.0",
-      "environment": "Revisão de instruções e exercício sintético com subagentes hospedados em 17/11/2026; sem dados de clientes.",
-      "scope": "Três análises, três revisões novas e síntese no protocolo inicial. Correções e tradução posteriormente revisadas; não equivalem à regressão completa da versão distribuída.",
-      "limitations": "Não demonstra diversidade de modelos nem execução no Claude Code. Custos e identidades de modelos não expostos. Restrições comportamentais não comprovam sandbox técnico.",
-      "evidence": "evidence/native-llm-council-0.1.0.md",
+      "version": "0.2.0",
+      "environment": "Revisão editorial em português com um exemplo fictício de compra para uma loja.",
+      "scope": "Instruções, exemplo de decisão e pacote de instalação. O exercício com seis participantes pertence ao protocolo anterior.",
+      "limitations": "Ainda faltam testes com gestores e execução completa desta versão no Codex local e no Claude Code.",
+      "evidence": "evidence/native-llm-council-0.2.0.md",
       "reviewAfterDays": 60,
-      "contentSha256": "36ac9b96b2757bb51367fff9023878d0676b12659baa45e5e2e4b179e3567ac4"
+      "contentSha256": "86593435e52ce45089c90643502a176666c812b1ef0f4a3311980bfd5b4829ac"
     },
     "setup": {
       "requirements": [
@@ -252,7 +252,7 @@
       "steps": [
         {
           "text": "Baixe a edição do catálogo e entre na pasta.",
-          "code": "git clone --branch v2.1.0 https://github.com/pedroeckel/ia-em-pratica.git\ncd ia-em-pratica"
+          "code": "git clone --branch v2.1.1 https://github.com/pedroeckel/ia-em-pratica.git\ncd ia-em-pratica"
         },
         {
           "text": "Confira o destino antes de instalar.",
@@ -263,18 +263,28 @@
           "code": "node scripts/install.mjs --skill native-llm-council --agent codex --scope user"
         }
       ],
-      "verify": "No Codex, peça $native-llm-council. No Claude Code individual, /native-llm-council; pelo plugin, /produto-para-codigo:native-llm-council. COMPLETE exige três análises e três revisões novas; sem subagentes isolados, o resultado é NOT_RUN.",
+      "verify": "No Codex, use $native-llm-council. No Claude Code, use /native-llm-council ou, pelo plugin, /produto-para-codigo:native-llm-council. A resposta informa se o conselho foi concluído, ficou parcial ou não pôde ser realizado.",
       "uninstall": "Remova somente a pasta native-llm-council do destino informado, preservando edições próprias. No pacote Claude, use o gerenciador de plugins."
     },
-    "prompt": "Use $native-llm-council para avaliar esta decisão com três análises independentes e revisão cruzada. Utilize somente as evidências que eu fornecer e não execute a implementação.",
+    "prompt": "Use $native-llm-council para me ajudar a escolher um fornecedor. A loja abre em 10 dias e posso gastar até R$ 10 mil. A proposta A custa R$ 8 mil e prevê entrega em 15 dias. A B custa R$ 9,5 mil e prevê entrega em 8 dias. Qual faz mais sentido e o que devo confirmar antes de fechar?",
     "tags": [
       "conselho",
-      "multiagente",
+      "decisão",
+      "negócios",
+      "fornecedores",
+      "compras",
+      "custos",
+      "prazos",
+      "prioridades",
+      "riscos",
+      "projetos",
       "subagentes",
+      "Conselho de IAs Nativo",
+      "multiagente",
+      "Karpathy",
       "decisões",
       "revisão",
-      "evidências",
-      "Karpathy"
+      "evidências"
     ]
   }
 ]

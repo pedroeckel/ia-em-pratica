@@ -1,5 +1,10 @@
 # Histórico
 
+## 2.1.1 — 2026-11-30
+
+- Conselho de IA para decisões de negócio 0.2.0. A pessoa pode descrever uma escolha em texto livre e receber a recomendação, os riscos e o que conferir antes de agir. Inclui um exemplo de escolha entre fornecedores com teto de gasto e prazo de abertura da loja.
+- O identificador de instalação e os critérios de conclusão das análises e revisões continuam compatíveis com a edição anterior.
+
 ## 2.1.0 — 2026-11-17
 
 - Adiciona Conselho de IAs Nativo 0.1.0 em português: três análises independentes, três revisões novas e síntese com divergências.

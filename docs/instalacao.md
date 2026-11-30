@@ -1,6 +1,6 @@
 # Instalar e usar
 
-> Esta página instala a edição v2.1.0. Ela mantém o estado “em avaliação”: os exercícios de agente não substituem testes com usuários. Preserve suas edições antes de atualizar uma skill 1.x; o instalador recusa sobrescrever conteúdo diferente.
+> Esta página instala a edição v2.1.1. Ela mantém o estado “em avaliação”: os exercícios de agente não substituem testes com usuários. Preserve suas edições antes de atualizar uma skill 1.x; o instalador recusa sobrescrever conteúdo diferente.
 
 ## Qual cliente você usa?
 
@@ -17,7 +17,7 @@ Esses destinos são locais; não significam instalação em ChatGPT na nuvem ou 
 Requisitos: Git e Node.js 22 ou superior. Baixe a versão da aula e entre na pasta:
 
 ```sh
-git clone --branch v2.1.0 https://github.com/pedroeckel/ia-em-pratica.git
+git clone --branch v2.1.1 https://github.com/pedroeckel/ia-em-pratica.git
 cd ia-em-pratica
 node scripts/install.mjs --skill all --agent codex --scope user --dry-run
 node scripts/install.mjs --skill all --agent codex --scope user
@@ -72,7 +72,7 @@ No Claude Code com o plugin: `/produto-para-codigo:criar-prd Ajude a organizar a
 
 Continue no próprio chat para detalhar o plano e produzir o material: no Codex, use `$criar-spec` e `$executar-spec`; no Claude Code com pastas individuais, `/criar-spec` e `/executar-spec`; via plugin, `/produto-para-codigo:criar-spec` e `/produto-para-codigo:executar-spec`. Não é necessário saber programar ou informar caminhos de arquivos. Veja os [exemplos não técnicos](../examples/fluxo-generico/README.md). O [exercício de software](../examples/fluxo-completo/relatorio.md) é uma referência histórica das versões 1.x, não um pré-requisito. As regras do seu repositório e as permissões reais do cliente continuam valendo.
 
-## Conselho de IAs Nativo (opcional)
+## Conselho de IA para decisões de negócio (opcional)
 
 Instale apenas esta skill com `node scripts/install.mjs --skill native-llm-council --agent codex --scope user --dry-run` e repita sem `--dry-run` após conferir o destino. Para Claude Code individual, use `--agent claude-code`.
 
