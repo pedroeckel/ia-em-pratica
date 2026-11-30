@@ -18,10 +18,11 @@
     "SKILL.md": "8a17a258da3c561de74393154342072ce36f96861e79ac76512f5d8556326333"
   },
   "native-llm-council": {
-    "agents/openai.yaml": "642827601e423d3d2d9b5d146a939c11d472ff43e3254bb6e52d8604f01ab77e",
+    "agents/openai.yaml": "d7871fe6dbef0637ad610a76e3cb1ff75a2ca25546b1020f33d68cc4c9c718a0",
     "LICENSE": "35a0c05578ac7bcac697cf46ae7299145bd39436ebe2b92139ee9b89a00a0772",
-    "references/prompts.md": "9696779290ecc3a32d1d5e821398252312e41c27b394f7ce6a8634ec909f0e6a",
-    "references/runtimes.md": "53e30ca66637298d0da944768c4054c6ef05a4cb773d95b3ed748553aa42faf9",
-    "SKILL.md": "4447ac6695248ed94006f679f0c73321feceb71d8d1cfd709254372d30a48d85"
+    "references/conducao.md": "3a171af1d66600dfd7f7714806d057426f03ec6cb1a78ca445d43afd1dad23cb",
+    "references/prompts.md": "17606aedf91af040defeb842d129ffbbcea309815ed2216ac480df62f645bb48",
+    "references/runtimes.md": "b0c14d71d07242e35cda4af74f308c0b05a231a1df48fc7a9cbaa9ce1f8025b3",
+    "SKILL.md": "b4f1d571b89b2d22d53865557b0025a7eba1bfd46fda6ec4680c37da789c4a0a"
   }
 }
