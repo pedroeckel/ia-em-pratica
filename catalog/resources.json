@@ -141,8 +141,8 @@
     "id": "executar-spec",
     "type": "skill",
     "title": "Produzir e conferir",
-    "summary": "Realize o trabalho a partir do plano e confira o que ficou pronto.",
-    "outcome": "Uma entrega revisada, com indicação clara do que depende de dados ou ações externas.",
+    "summary": "Crie um arquivo, texto ou mudança de software a partir do seu pedido. A skill também retoma trabalhos iniciados e confere o resultado.",
+    "outcome": "A entrega no formato pedido, com uma conferência do resultado e indicação do que ainda faltar.",
     "provider": "Pedro Eckel",
     "ownership": "autoral",
     "url": "https://github.com/pedroeckel/ia-em-pratica/tree/main/skills/executar-spec",
@@ -157,29 +157,29 @@
       "claude-code"
     ],
     "compatibility": {
-      "codex": "Formato compatível documentado; execução desta revisão 2.0.0 no cliente e uso por pessoas não técnicas ainda em avaliação.",
-      "claude-code": "Formato compatível documentado; execução desta revisão 2.0.0 no cliente e uso por pessoas não técnicas ainda em avaliação."
+      "codex": "Instalação individual prevista. A execução desta versão no cliente instalado e o uso com pessoas do público-alvo continuam em avaliação.",
+      "claude-code": "Instalação individual prevista. A execução desta versão no cliente instalado e o uso com pessoas do público-alvo continuam em avaliação."
     },
     "validation": {
       "status": "em-avaliacao",
       "date": null,
-      "version": "2.0.0",
-      "environment": "Exercícios locais de agente e revisão independente das instruções em 16/11/2026; sem teste humano.",
-      "scope": "Cenário de guia de boas-vindas com as três skills e preparação de troca de livros com criar-spec e executar-spec. Conferência estrutural, do catálogo e do instalador separada dos exercícios.",
-      "limitations": "Validação estrutural não comprova facilidade de uso. A revisão 2.0.0 precisa ser exercitada nos clientes e com o público-alvo antes de receber selo de teste.",
-      "evidence": "evidence/fluxo-generico-2.0.0.md",
+      "version": "2.1.0",
+      "environment": "Exercícios locais com dados fictícios e a instrução da skill isolada.",
+      "scope": "Pedido direto de um CSV com um valor desconhecido e retomada de um pequeno módulo de atendimento.",
+      "limitations": "Exercícios limitados a dois pedidos. O carregamento da skill pelos clientes instalados e o uso por pessoas do público-alvo ainda precisam ser observados.",
+      "evidence": "evidence/executar-spec-2.1.0.md",
       "reviewAfterDays": 90,
-      "contentSha256": "2f2c3ec83a1cdb8232aab8963d5aaf79844d129c7388a9f0e09ef167873a59ba"
+      "contentSha256": "3e07f655468250d8e980f754ebc388c805d1ffeb8a01d191fa12546d8b140308"
     },
     "setup": {
       "requirements": [
-        "Codex ou Claude Code local.",
-        "Node.js 22 ou superior para o instalador; alternativa manual no guia."
+        "Codex ou Claude Code com os meios necessários à entrega pedida. Você pode usar esta skill sozinha.",
+        "Para instalar, copie a pasta do ZIP ou use o instalador com Git e Node.js 22 ou superior."
       ],
       "steps": [
         {
-          "text": "Baixe a edição 2.0.0 do catálogo e entre na pasta.",
-          "code": "git clone --branch v2.0.0 https://github.com/pedroeckel/ia-em-pratica.git\ncd ia-em-pratica"
+          "text": "Baixe a edição 2.2.0 do catálogo e entre na pasta.",
+          "code": "git clone --branch v2.2.0 https://github.com/pedroeckel/ia-em-pratica.git\ncd ia-em-pratica"
         },
         {
           "text": "Confira o destino antes de instalar.",
@@ -190,10 +190,10 @@
           "code": "node scripts/install.mjs --skill executar-spec --agent codex --scope user"
         }
       ],
-      "verify": "No Codex, abra a seleção de skills ou mencione $executar-spec. No Claude Code, use /executar-spec; via plugin, use /produto-para-codigo:executar-spec. Se não aparecer, confira o destino indicado pelo instalador.",
+      "verify": "No Codex, copie o primeiro pedido acima. No Claude Code, use /executar-spec ou, pelo plugin, /produto-para-codigo:executar-spec. Abra o CSV e confira se os dois itens somam R$ 46.",
       "uninstall": "Remova somente a pasta executar-spec do destino informado na instalação, depois de preservar eventuais edições próprias. O instalador não modifica suas configurações de MCP."
     },
-    "prompt": "Use $executar-spec para produzir o guia de boas-vindas a partir do plano desta conversa. Use apenas os dados fornecidos e sinalize o que faltar.",
+    "prompt": "Use $executar-spec para criar um arquivo CSV com as colunas Item, Quantidade e Total. Vendi 3 cadernos a R$ 12 cada e 2 canetas a R$ 5 cada. Inclua uma linha com o total geral.",
     "tags": [
       "execução",
       "documentos",

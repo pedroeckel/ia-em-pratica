@@ -4,7 +4,7 @@
 
 Curadoria de [Pedro Eckel](https://github.com/pedroeckel) para suas turmas e para quem quer aplicar IA em projetos reais. Três skills organizam o fluxo de definição, planejamento e execução. O Conselho ajuda a escolher entre propostas, fornecedores ou projetos.
 
-> A edição 2.1.1 traz o Conselho de IA para decisões de negócio 0.2.0. As skills permanecem em avaliação; ainda não houve teste com pessoas do público-alvo.
+> A edição 2.2.0 traz “Produzir e conferir” 2.1.0, que pode ser usada sozinha a partir de um pedido direto. As skills permanecem em avaliação; ainda não houve teste com pessoas do público-alvo.
 
 [**Explorar o catálogo →**](https://pedroeckel.github.io/ia-em-pratica/) · [Começar pelos exemplos](examples/fluxo-generico/README.md) · [Como validamos](docs/curadoria.md) · [Catálogo no GitHub](CATALOG.md)
 
@@ -28,12 +28,12 @@ Curadoria de [Pedro Eckel](https://github.com/pedroeckel) para suas turmas e par
 3. Continue na mesma conversa: `Use $criar-spec para detalhar o que combinamos em um plano.`
 4. Peça: `Use $executar-spec para produzir o material com os dados que forneci e sinalizar o que faltar.`
 
-Você pode começar de uma ideia, um plano já existente ou uma conversa anterior. Não precisa criar pastas nem conhecer as siglas. As skills orientam a IA; a instalação ainda depende de um cliente compatível. Não são um aplicativo independente.
+Se já sabe o que quer receber, comece diretamente com [Produzir e conferir](skills/executar-spec/SKILL.md). O primeiro pedido pode trazer apenas os dados e o formato da entrega. Não precisa criar pastas nem conhecer as siglas. As skills orientam a IA; a instalação ainda depende de um cliente compatível. Não são um aplicativo independente.
 
 Para o Codex, com Node.js 22+ e Git instalados:
 
 ```sh
-git clone --branch v2.1.1 https://github.com/pedroeckel/ia-em-pratica.git
+git clone --branch v2.2.0 https://github.com/pedroeckel/ia-em-pratica.git
 cd ia-em-pratica
 node scripts/install.mjs --skill all --agent codex --scope user --dry-run
 node scripts/install.mjs --skill all --agent codex --scope user
@@ -64,7 +64,7 @@ O conselho compara as propostas e explica qual delas atende às suas condições
 
 ## O que foi validado
 
-A evidência histórica abaixo se refere às versões 1.x. A revisão 2.0.0 permanece em avaliação. Dois [exercícios de agente fora de tecnologia](examples/fluxo-generico/README.md) e uma [revisão independente](evidence/fluxo-generico-2.0.0.md) foram registrados; isso não substitui teste com usuários.
+Na [revisão 2.1.0 de Produzir e conferir](evidence/executar-spec-2.1.0.md), dois exercícios cobriram a produção de um CSV em conversa nova e a retomada de um módulo de software. A edição 2.0.0 tem evidência própria. Dois [exercícios de agente fora de tecnologia](examples/fluxo-generico/README.md) e uma [revisão independente](evidence/fluxo-generico-2.0.0.md) foram registrados; isso não substitui teste com usuários.
 
 O fluxo anterior foi exercitado em uma biblioteca de carrinho: seis requisitos, oito critérios e 26 testes. Uma primeira revisão detectou uma lacuna de cobertura; a correção foi confirmada em nova rodada, com quatro erros comportamentais detectados pelos testes. [Leia a evidência e os limites](evidence/fluxo-produto.md).
 
