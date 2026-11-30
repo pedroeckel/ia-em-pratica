@@ -1,5 +1,9 @@
 # Histórico
 
+## 2.2.0 — 2026-11-30
+
+- “Produzir e conferir” 2.1.0 aceita um pedido direto, um rascunho ou uma SPEC. Reúne em uma única instrução o ciclo do TLC de produzir por partes, conferir pelo pedido e corrigir falhas. Inclui um primeiro pedido que funciona em conversa nova.
+
 ## 2.1.1 — 2026-11-30
 
 - Conselho de IA para decisões de negócio 0.2.0. A pessoa pode descrever uma escolha em texto livre e receber a recomendação, os riscos e o que conferir antes de agir. Inclui um exemplo de escolha entre fornecedores com teto de gasto e prazo de abertura da loja.

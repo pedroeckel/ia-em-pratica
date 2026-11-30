@@ -1,84 +1,43 @@
 ---
 name: executar-spec
-description: "Produz uma entrega a partir de um plano ou SPEC e confere o resultado contra o combinado. Use para executar ou retomar trabalhos como documentos, planilhas, processos, materiais, eventos ou software, dentro das ferramentas e autorizações disponíveis."
+description: "Produz e confere uma entrega a partir de um pedido direto, rascunho, plano ou SPEC. Use para criar ou terminar um documento, uma planilha, materiais de um processo ou evento, ou uma mudança de software. Também serve para retomar uma entrega iniciada."
 license: CC-BY-4.0
 metadata:
-  version: "2.0.0"
+  version: "2.1.0"
   based-on: "tlc-spec-driven 3.2.0 — Felipe Rodrigues (github.com/felipfr)"
 ---
 
-# Produzir e conferir — executar SPEC
+# Produzir e conferir
 
-Realize o trabalho descrito no plano e mostre o que ficou pronto, o que foi
-conferido e o que ainda depende de uma pessoa ou ferramenta. Uma SPEC é um plano
-detalhado; não pressupõe software, Git ou uma estrutura de pastas.
+Pegue o pedido como ponto de partida. Se a pessoa já descreveu o que precisa, produza na mesma conversa. Só faça planejamento separado quando a pessoa pedir ou quando uma decisão de escopo realmente impedir a execução. A skill funciona por si só.
 
-## Entender a entrega e o estado atual
+## Defina o que conta como pronto
 
-Use o plano já presente na conversa, um documento indicado ou instruções claras da
-pessoa. Não exija arquivo, PRD separado ou etapas anteriores formais. Se faltar uma
-definição que impeça a execução, esclareça somente essa parte; a skill `$criar-spec`
-pode ajudar a detalhá-la, mas não é uma dependência obrigatória.
+Identifique o que a pessoa quer receber, em qual formato e o que ela precisa conseguir fazer com a entrega. Use os dados já fornecidos. Uma frase pode bastar. Se houver uma SPEC, use os critérios dela. Ao retomar, examine o material existente e preserve o trabalho que já atende ao pedido.
 
-Confira materiais e trabalho existentes antes de produzir algo novo. Preserve
-conteúdo válido e mudanças alheias. Apresente um plano curto proporcional ao
-trabalho, com resultado esperado e forma de conferir. Ao retomar, descubra o que
-já está feito e continue sem refazer etapas concluídas.
+Para uma entrega simples, vá direto ao resultado. Se houver várias partes, ordene apenas as que dependem umas das outras. Por exemplo, em um relatório de vendas, confira os totais antes de escrever a conclusão. Explicite escolhas que possam mudar o resultado. Resolva detalhes reversíveis e prossiga. Se faltar um dado decisivo, pergunte por ele e adiante as partes independentes.
 
-## Produzir por resultados
+## Produza e confira cada parte
 
-Execute em partes que possam ser conferidas. Para um material, escreva e revise;
-para uma planilha, organize os dados e confira os cálculos; para software, altere
-o código e rode as verificações pertinentes. Leia
-[execucao-e-validacao.md](references/execucao-e-validacao.md) para escolher uma
-verificação adequada ao tipo de entrega.
+1. Escolha a próxima parte que já pode produzir. Defina um resultado observável a partir do pedido.
+2. Crie ou edite a entrega com os meios disponíveis. Se a pessoa pediu um arquivo e você pode gerá-lo, salve-o no formato solicitado. Se pediu um texto para usar na conversa, entregue o texto ali.
+3. Confira o resultado que a pessoa vai usar. Para um documento, reabra o arquivo e compare o conteúdo com os dados fornecidos. Para uma planilha, confira unidades, fórmulas e totais com um cálculo separado. Para um material visual, examine a versão renderizada quando possível. Para software, exercite o comportamento esperado e casos de limite pela entrada normal, usando os testes e comandos do projeto.
+4. Se uma checagem falhar, corrija a causa e rode-a de novo, mantendo o resultado esperado. Se a falha persistir, registre o impedimento e avance nas partes independentes. Avance até completar todas as partes que o pedido permite.
 
-Use as ferramentas disponíveis e o formato solicitado. Não acrescente software,
-programação ou automações quando a entrega não precisar deles. Entregue no chat
-quando isso bastar; crie arquivos quando pedidos ou necessários ao resultado.
-Não substitua execução por uma lista de recomendações se puder produzir a entrega.
+Use o processo já adotado pelo projeto quando ele existir. Ferramentas específicas só são necessárias quando a própria entrega depende delas. Se houver uma exigência de revisão independente, siga-a e identifique quem conferiu. Para uma tarefa comum, confira você mesmo. Um plano, um script gerador ou instruções de montagem só constituem o produto final quando a pessoa pediu esse formato.
 
-Se faltar dado, marque a lacuna e continue o que não depender dela. Não invente
-contatos, resultados de pesquisa, valores ou aprovações. Se faltar uma ferramenta,
-explique o limite e produza a parte útil possível: por exemplo, preparar o roteiro
-de um evento não significa reservar o espaço ou realizar o evento.
+## Entregue algo que a pessoa possa usar
 
-Use a autorização vigente para ações externas. Produzir um texto não autoriza
-enviá-lo; planejar um evento não autoriza contratar fornecedores; implementar
-software não autoriza publicá-lo. Não peça aprovação repetida para trabalho já
-autorizado. Antes de um novo compromisso externo, deixe o resultado revisável e
-obtenha a decisão que estiver faltando.
+Comece pelo arquivo, texto ou mudança concluída. Informe brevemente o que conferiu e qual foi o resultado. Compare o conjunto final com o pedido original, inclusive formato e partes solicitadas.
 
-## Conferir o que foi combinado
+Identifique exatamente o que ainda faltar. Um contato desconhecido pode ficar sinalizado em um rascunho. Esse mesmo contato pode impedir que um guia esteja pronto para distribuição. Se uma ferramenta falhar, tente uma alternativa compatível com o formato pedido. Se só conseguir outro formato ou uma parte do trabalho, entregue o que for útil e indique a diferença. Para enviar um convite, contratar ou publicar, use a autorização já concedida. Se ela cobrir apenas a preparação do material, entregue-o para revisão e peça autorização antes da ação externa.
 
-Compare a entrega com o plano original, não apenas com o que acabou de produzir.
-Use evidências do próprio trabalho: conteúdo, cálculo, demonstração ou teste,
-conforme o caso. Corrija falhas dentro do escopo e repita somente as checagens
-necessárias. Se um erro persistir sem nova forma de resolvê-lo, apresente a causa
-e a decisão ou recurso necessário, sem repetir tentativas iguais.
+Se o trabalho for interrompido, registre no chat ou no local já adotado o que foi conferido, o que está em aberto e por onde retomar.
 
-Uma releitura separada pode bastar para uma tarefa simples. Use revisão adicional
-quando o risco ou as regras do projeto justificarem e o ambiente permitir. Não
-rotule autorrevisão como independente nem imponha subagentes ou relatórios formais
-a todo trabalho. Não declare validação que não foi realizada.
+**Exemplo de pedido direto**
 
-## Entregar com clareza
+> Use $executar-spec para criar um arquivo CSV com as colunas Item, Quantidade e Total. Vendi 3 cadernos a R$ 12 cada e 2 canetas a R$ 5 cada. Inclua uma linha com o total geral.
 
-Apresente a entrega e uma conferência curta: o que foi atendido, como verificou,
-pendências e próximo passo. Diferencie “rascunho produzido”, “resultado conferido”
-e “aprovado pela pessoa” quando essa aprovação fizer parte do contexto. A ausência
-de uma etapa cerimonial não é pendência; uma necessidade real não atendida é.
+Nesse caso, entregue o CSV. Confira nele os valores de R$ 36 e R$ 10 e o total geral de R$ 46.
 
-Se precisar pausar, registre o resultado parcial e o ponto de retomada no próprio
-chat ou no local já usado pelo projeto, sem criar uma estrutura paralela.
-
-## Origem e adaptação
-
-Adaptada de **Tech Lead's Club — Spec-Driven Development**, `tlc-spec-driven`
-3.2.0, por [Felipe Rodrigues](https://github.com/felipfr), sob
-[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
-A fonte consultada inclui `SKILL.md`, `tasks.md`, `implement.md` e `validate.md`.
-Esta versão mantém planejamento proporcional, execução por resultados e
-conferência contra o combinado. Amplia a aplicação para entregas não técnicas e
-remove convenções de um projeto específico e obrigações universais de Git,
-commits, relatórios e testes de mutação. Não depende dos scripts da skill original.
+Adaptação de *Tech Lead’s Club — Spec-Driven Development* 3.2.0, de [Felipe Rodrigues](https://github.com/felipfr), sob [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Esta edição aplica o ciclo de definir o resultado, executar por partes e verificar cada entrega a trabalhos técnicos e de negócio.

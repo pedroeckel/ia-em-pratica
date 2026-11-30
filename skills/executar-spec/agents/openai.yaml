@@ -1,4 +1,4 @@
 interface:
   display_name: "Produzir e conferir"
-  short_description: "Executa o plano e confere o resultado combinado"
-  default_prompt: "Use $executar-spec para produzir a entrega a partir do plano desta conversa e conferir o resultado. Explique o que ficar pendente em linguagem simples."
+  short_description: "Cria a entrega pedida e confere o resultado"
+  default_prompt: "Use $executar-spec para criar um arquivo CSV com as colunas Item, Quantidade e Total. Vendi 3 cadernos a R$ 12 cada e 2 canetas a R$ 5 cada. Inclua uma linha com o total geral."

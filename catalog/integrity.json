@@ -12,10 +12,9 @@
     "SKILL.md": "04537194e64f10f7fb05736d4a2d72286c76bf62439adc9c474752449c84a68a"
   },
   "executar-spec": {
-    "agents/openai.yaml": "f0726d47add5853fed2b4758a68cf2bf744f5d2f47137efbdfeecb4338186f3a",
+    "agents/openai.yaml": "c7acda652d7eed747dd0a3b38e37c42f38ae8d9a5511d86760f5de4a4333d677",
     "LICENSE": "35a0c05578ac7bcac697cf46ae7299145bd39436ebe2b92139ee9b89a00a0772",
-    "references/execucao-e-validacao.md": "d1095e3dd9c2d611fa086500f98db290aef31aea622b45e6d80e7cc951b6c29c",
-    "SKILL.md": "8a17a258da3c561de74393154342072ce36f96861e79ac76512f5d8556326333"
+    "SKILL.md": "953335cb234167c27a7ce90bb2fa3c4105c775c6d6a545375a241df7c6c5675d"
   },
   "native-llm-council": {
     "agents/openai.yaml": "d7871fe6dbef0637ad610a76e3cb1ff75a2ca25546b1020f33d68cc4c9c718a0",

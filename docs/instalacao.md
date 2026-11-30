@@ -1,6 +1,6 @@
 # Instalar e usar
 
-> Esta página instala a edição v2.1.1. Ela mantém o estado “em avaliação”: os exercícios de agente não substituem testes com usuários. Preserve suas edições antes de atualizar uma skill 1.x; o instalador recusa sobrescrever conteúdo diferente.
+> Esta página instala a edição v2.2.0. Ela mantém o estado “em avaliação”: os exercícios de agente não substituem testes com usuários. Preserve suas edições antes de atualizar uma skill 1.x; o instalador recusa sobrescrever conteúdo diferente.
 
 ## Qual cliente você usa?
 
@@ -17,7 +17,7 @@ Esses destinos são locais; não significam instalação em ChatGPT na nuvem ou 
 Requisitos: Git e Node.js 22 ou superior. Baixe a versão da aula e entre na pasta:
 
 ```sh
-git clone --branch v2.1.1 https://github.com/pedroeckel/ia-em-pratica.git
+git clone --branch v2.2.0 https://github.com/pedroeckel/ia-em-pratica.git
 cd ia-em-pratica
 node scripts/install.mjs --skill all --agent codex --scope user --dry-run
 node scripts/install.mjs --skill all --agent codex --scope user
@@ -65,6 +65,8 @@ No PowerShell: `Get-FileHash .\criar-prd.zip -Algorithm SHA256`. Compare com o h
 - Use `--dry-run` para ver o destino. Links simbólicos em `.agents`, `.claude` ou no destino da skill são recusados para evitar escrever em outro local sem perceber.
 
 ## Primeiro pedido
+
+Para produzir diretamente, instale apenas `executar-spec` e use o [exemplo de pedido de CSV](../skills/executar-spec/SKILL.md). Você também pode percorrer as três etapas para desenvolver uma ideia.
 
 No Codex: `Use $criar-prd para organizar a criação de um guia de boas-vindas para novos funcionários da minha loja.`
 No Claude Code com pasta individual: `/criar-prd Ajude a organizar a criação de um guia de boas-vindas para novos funcionários da minha loja.`
